@@ -17,27 +17,21 @@ A simple CRUD-based Student Management System developed using Python and MySQL. 
 
 ## MySQL Database Setup
 
-```sql
 CREATE DATABASE sturegtr_db;
 
 USE sturegtr_db;
 
 CREATE TABLE students (
-    id INT PRIMARY KEY AUTO_INCREMENT,
-    name VARCHAR(100),
-    age INT,
-    department VARCHAR(100)
+id INT PRIMARY KEY AUTO_INCREMENT,
+name VARCHAR(100),
+age INT,
+department VARCHAR(100)
 );
-```
 
 ## Install Package
 
-```bash
 pip install mysql-connector-python
-```
 
 ## Run Project
 
-```bash
 python student.py
-```
